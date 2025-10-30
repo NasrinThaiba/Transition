@@ -1,0 +1,44 @@
+div{
+  font-size: 25px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bold;
+  text-align: center;
+  align-items: center;
+  padding: 20px;
+}
+
+
+.smooth-box {
+  width: 150px;
+  height: 150px;
+  margin-left: 43%;
+  padding: 20px;
+  background: royalblue;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 1s ease-out; /* GPU-accelerated */
+}
+
+.smooth-box:hover {
+  transform: scale(1.5) rotate(25deg);
+}
+
+
+.laggy-box {
+  width: 150px;
+  height: 150px;
+  margin-left: 43%;
+  padding: 20px;
+  background: royalblue;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 1s ease-out ; /* CPU heavy transition property tduration ttiming function tdelay*/
+}
+
+.laggy-box:hover {
+  background: crimson;
+}
